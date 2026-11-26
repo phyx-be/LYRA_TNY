@@ -1,0 +1,49 @@
+Altium Designer Pick and Place Locations
+C:\Users\Wim\SynologyDrive\Drive\Electronics\LYRA_TNY_00\.\OUTPUT\Pick Place\Pick Place for LYRA_TNY_00.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       29/10/26
+Time:       23:05
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+"Designator","Comment","Layer","Footprint","Center-X(mil)","Center-Y(mil)","Rotation","Description","Supplier 1","Supplier 2","Supplier 3","Supplier Part Number 1","Supplier Part Number 2","Supplier Part Number 3","Value"
+"C8","CAP_CERAMIC","TopLayer","C0402","574.803","137.795","0","Capacitor Ceramic","LCSC","LCSC","Generic","C6119793","C33546001","2u2F 35V 0402 X5R","2u2F 35V"
+"C4","CAP_CERAMIC","TopLayer","C0402","137.795","271.654","270","Capacitor Ceramic","LCSC","LCSC","Generic","C6119763","C7472949","10uF 10V 0402 X5R","10uF 10V"
+"C3","CAP_CERAMIC","TopLayer","C0402","137.795","381.890","180","Capacitor Ceramic","LCSC","LCSC","Generic","C6119793","C33546001","2u2F 35V 0402 X5R","2u2F 35V"
+"U2","Ideal Diode MX74700T 3.2V to 100V input range, Vf 20mV","TopLayer","SOT23-6","548.228","455.708","270","","LCSC","","","C22468156","","","MX74700T"
+"C2","CAP_CERAMIC","TopLayer","C0402","547.244","548.228","0","Capacitor Ceramic","Farnell","","Generic","1758896","","100nF 16V 0402 X7R","100nF 16V"
+"R6","RESISTOR","TopLayer","R0402","574.803","94.488","0","","LCSC","","Generic","C274895","","5K1 1% 0402","5K1"
+"R3","RESISTOR","TopLayer","R0402","149.606","118.110","90","","LCSC","","Generic","C274895","","5K1 1% 0402","5K1"
+"T1","MDD06N03J N-Ch MOSFET 2.5W 30V 6A 14mO@10V Vgs 2.0 DFN-6L(2x2)","TopLayer","DFN2020-6L","539.370","321.850","180","","LCSC","LCSC","","C55335521","C55335523","","MDD06N03J"
+"L1","1.4A 4.7uH ±20% 260mO 1.5Asat 0806","TopLayer","PIM201608S","212.598","394.685","270","","LCSC","","","C53514738","","","PIM201608S4R7MBCA"
+"U3","4.5~24Vin 1A2 0.8~8Vout 1MHz SOT23-6 EA9203","TopLayer","SOT23-6","157.034","554.076","270","=Description","LCSC","","","C5213772","","","EA9203"
+"R7","RESISTOR","TopLayer","R0402","137.795","459.646","180","","Farnell","LCSC","Generic","1358096","C2936656","100K 1% 0402","100K"
+"C6","CAP_CERAMIC","TopLayer","C0402","137.795","420.276","180","Capacitor Ceramic","LCSC","LCSC","Generic","C6119793","C33546001","2u2F 35V 0402 X5R","2u2F 35V"
+"C5","CAP_CERAMIC","TopLayer","C0402","212.598","459.646","180","Capacitor Ceramic","Farnell","","Generic","1758896","","100nF 16V 0402 X7R","100nF 16V"
+"R8","RESISTOR","TopLayer","R0402","137.795","326.772","180","","LCSC","","Generic","C54920630","","16K 1% 0402","16K"
+"R9","RESISTOR","TopLayer","R0402","165.354","648.622","0","","LCSC","","Generic","C274895","","5K1 1% 0402","5K1"
+"C7","CAP_CERAMIC","TopLayer","C0402","216.535","295.276","0","Capacitor Ceramic","LCSC","LCSC","Generic","C6119763","C7472949","10uF 10V 0402 X5R","10uF 10V"
+"R1","RESISTOR","TopLayer","R0402","216.535","330.709","0","","LCSC","","Generic","C274895","","5K1 1% 0402","5K1"
+"P4","Header 1.0mm RA Shrouded 4","TopLayer","WE_665104131822","472.441","680.610","180","","Wurth","Mouser","LCSC","665104131822","710-665104131822","C2905006","665104131822"
+"SW1","LP SMD tact sw 3x2.5mm","TopLayer","OMR_B3U-1000P","346.457","326.772","0","","LCSC","LCSC","Digi-Key","C561514","C231329","SW1020CT-ND","B3U-1000P"
+"U1","WCH CH32X035G8U6 QFN28 RISC-V 32-bit MCU, 62KB Flash, 10KB RAM, USB PD","TopLayer","QFN_28_4.0x4.0_P0.4","385.827","477.362","180","","LCSC","","","C7437027","","","CH32X035G8U6"
+"TP8","TEST_PAD","TopLayer","TP_0.4mm","0.000","750.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"TP9","TEST_PAD","TopLayer","TP_0.4mm","0.000","650.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"R5","RESISTOR","TopLayer","R0402","285.657","669.291","270","","LCSC","","Generic","C274895","","5K1 1% 0402","5K1"
+"R4","RESISTOR","TopLayer","R0402","325.244","669.291","270","","LCSC","","Generic","C274895","","5K1 1% 0402","5K1"
+"TP7","TEST_PAD","TopLayer","TP_0.4mm","0.000","450.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"TP6","TEST_PAD","TopLayer","TP_0.4mm","700.000","350.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"TP5","TEST_PAD","TopLayer","TP_0.4mm","700.000","450.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"TP4","TEST_PAD","TopLayer","TP_0.4mm","700.000","550.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"TP3","TEST_PAD","TopLayer","TP_0.4mm","700.000","650.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"TP2","TEST_PAD","TopLayer","TP_0.4mm","0.000","550.000","90","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"TP1","TEST_PAD","TopLayer","TP_0.4mm","250.000","800.000","0","","XXX","","","FOOTPRINT ONLY","","","NO BOM"
+"C1","CAP_CERAMIC","TopLayer","C0402","464.567","330.709","270","Capacitor Ceramic","Farnell","","Generic","1758896","","100nF 16V 0402 X7R","100nF 16V"
+"D1","WS2812 based digital RGB LED 1010 package","TopLayer","LED_1010_WS2812B","159.449","752.953","180","=Description","LCSC","","","C5349953","","","XL-1010RGBC-WS2812B"
+"P2","Header 7","BottomLayer","HDR1X7","650.000","400.000","90","","","","","","","",""
+"P1","Header 7","BottomLayer","HDR1X7","50.000","400.000","90","","","","","","","",""
+"J1","USB 2.0 C Reversible Receptacle Horizontal full SMD","TopLayer","XUNPU-TYPEC-304S-ACP16","350.000","138.189","0","","LCSC","","","C720630","","","TYPEC-304S-ACP16"

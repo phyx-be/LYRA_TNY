@@ -1,0 +1,36 @@
+UNITS=INCH
+#
+#Component attribute names
+#
+@0 .comp_mount_type
+@1 .comp_height
+@2 .no_pop
+@3 .comp_ignore
+@4 .comp_variant_list
+@5 .placement_layer
+
+#
+#Component attribute text strings
+#
+&0 bottom_layer
+
+# CMP 0
+CMP 2 0.65 0.1 270 N P2 Header_7 ;0=2,1=0.0000,5=0
+TOP 0 0.65 0.1 270 N 12 5 1
+TOP 1 0.65 0.2 270 N 11 4 2
+TOP 2 0.65 0.3000001 270 N 34 3 3
+TOP 3 0.65 0.4 270 N 33 4 4
+TOP 4 0.65 0.5 270 N 22 17 5
+TOP 5 0.65 0.5999999 270 N 23 14 6
+TOP 6 0.65 0.6999999 270 N 32 5 7
+#
+# CMP 1
+CMP 3 0.05 0.1 270 N P1 Header_7 ;0=2,1=0.0000,5=0
+TOP 0 0.05 0.1 270 N 20 15 1
+TOP 1 0.05 0.2 270 N 39 42 2
+TOP 2 0.05 0.3000001 270 N 38 26 3
+TOP 3 0.05 0.4 270 N 28 5 4
+TOP 4 0.05 0.5 270 N 29 3 5
+TOP 5 0.05 0.5999999 270 N 30 3 6
+TOP 6 0.05 0.6999999 270 N 31 4 7
+#
